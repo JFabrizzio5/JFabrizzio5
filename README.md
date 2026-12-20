@@ -136,4 +136,4 @@ Mi framework sobre FastAPI. Con un comando arma el backend que nadie quiere escr
 
 Cuéntame qué se está rompiendo: **[cometax.click](https://cometax.click)** o [cometax@cometax.click](mailto:cometax@cometax.click).
 
-<sub><b>English:</b> Software architect and co-founder of CometaX, based in Mexico City. I build business systems, rescue legacy ones, and explain engineering on video.</sub>
+<sub><b>English:</b> Software architect and co-founder of CometaX, based in Mexico City. I build business systems, rescue legacy ones, and explain engineering on video. <a href="https://github.com/JFabrizzio5/Preguntas-Jos5dev/tree/main/en">Read my interview in English</a>.</sub>
