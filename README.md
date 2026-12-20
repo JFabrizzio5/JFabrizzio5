@@ -66,14 +66,19 @@ Ingeniería, contratación y negocio, explicados para que los entienda cualquier
 
 <p align="center">Todos mis videos: <a href="https://www.tiktok.com/@jos5dev"><b>TikTok</b></a> · <a href="https://www.instagram.com/jos5dev/"><b>Instagram</b></a> · <a href="https://www.facebook.com/profile.php?id=61596376684305"><b>Facebook</b></a> · <a href="https://www.youtube.com/@Jos5Dev/shorts"><b>YouTube</b></a></p>
 
-## Lo que más me preguntan
+## ¿Me quieres contratar? Primero conóceme
 
-- [¿Cómo te titulaste a los 19?](https://github.com/JFabrizzio5/Preguntas-Jos5dev/blob/main/titularme/a-los-19.md)
-- [¿Cómo filtraste 3,000 solicitudes?](https://github.com/JFabrizzio5/Preguntas-Jos5dev/blob/main/contratar/3000-solicitudes.md)
-- [¿Qué me tiene que entregar una consultora?](https://github.com/JFabrizzio5/Preguntas-Jos5dev/blob/main/negocio/que-me-deben-entregar.md)
-- [¿Cómo haces las animaciones 3D?](https://github.com/JFabrizzio5/Preguntas-Jos5dev/blob/main/ingenieria/como-hago-los-3d.md)
+<a href="https://jfabrizzio5.github.io/Preguntas-Jos5dev/"><img src="assets/entrevista.svg" width="100%" alt="Joseph Fabrizzio pensando, con signos de interrogación en 3D. ¿Me quieres contratar? Primero conóceme."></a>
 
-Hay 45 respuestas en **[Preguntas a Jos5dev](https://jfabrizzio5.github.io/Preguntas-Jos5dev/)**.
+La entrevista ya está contestada. Empieza por estas:
+
+- [¿Por qué debería contratarte?](https://github.com/JFabrizzio5/Preguntas-Jos5dev/blob/main/entrevista/por-que-contratarte.md)
+- [Cuéntame de un error tuyo](https://github.com/JFabrizzio5/Preguntas-Jos5dev/blob/main/entrevista/un-error.md)
+- [¿Qué pasa con mi empresa si te vas?](https://github.com/JFabrizzio5/Preguntas-Jos5dev/blob/main/entrevista/si-te-vas.md)
+- [¿Cuándo no debería contratarte?](https://github.com/JFabrizzio5/Preguntas-Jos5dev/blob/main/entrevista/cuando-no-contratarme.md)
+- [¿Eres un genio?](https://github.com/JFabrizzio5/Preguntas-Jos5dev/blob/main/conoceme/eres-un-genio.md)
+
+**[Lee la entrevista completa](https://jfabrizzio5.github.io/Preguntas-Jos5dev/)** · [In English](https://github.com/JFabrizzio5/Preguntas-Jos5dev/tree/main/en)
 
 ## Cómo pienso un sistema
 
