@@ -105,7 +105,7 @@ Mi framework sobre FastAPI. Con un comando arma el backend que nadie quiere escr
 | Proyecto | Qué es |
 |---|---|
 | **[Jos5Dev-TiktokSkills](https://github.com/JFabrizzio5/Jos5Dev-TiktokSkills)** | Las skills de Claude Code con las que hago mis videos: guion, edición, animación y métricas |
-| **[Preguntas-Jos5dev](https://github.com/JFabrizzio5/Preguntas-Jos5dev)** | 45 respuestas y 8 skills para cualquiera: revisar a un proveedor, entrevistar, pedir un aumento o animar en 3D |
+| **[Preguntas-Jos5dev](https://github.com/JFabrizzio5/Preguntas-Jos5dev)** | Mi entrevista contestada en español e inglés, mi historia y 8 skills para cualquiera |
 | **[MODSaes-Open](https://github.com/JFabrizzio5/MODSaes-Open)** | Extensión de Chrome para armar horarios en el IPN. [Más de 2,000 descargas](https://chromewebstore.google.com/detail/modsaes-open/ciakjkfldggpnfcoggkdmionbpbjmhhj) |
 | **[EGAL](https://github.com/JFabrizzio5/EGAL-INFORMATICA)** | Acceso a habitaciones de hotel con celular: ESP32, FastAPI y React Native |
 | **Rankit** | Los servicios del SaaS: [Laravel](https://github.com/JFabrizzio5/RanKitLaravel), [.NET](https://github.com/JFabrizzio5/Rankit-.Net-) y [Python](https://github.com/JFabrizzio5/RanKiT-visibility-tracker-Python) |
