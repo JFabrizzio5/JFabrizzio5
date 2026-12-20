@@ -28,37 +28,42 @@ Mi empresa. Hacemos software a la medida para negocios en México: lo diseñamos
   <a href="https://www.instagram.com/cometaxcompany/"><b>@cometaxcompany</b></a>
 </p>
 
-## Mis videos
+## Lo que hago
+
+<img src="assets/tecnologias.svg" width="100%" alt="Animación: quince tecnologías que pasan de iconos planos a bloques 3D. Construyo, rescato y mantengo sistemas. Python, FastAPI, Laravel, .NET, Java, Vue, TypeScript, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, Linux, AWS y Google Cloud.">
+
+## Mis videos y mis productos
 
 Ingeniería, contratación y negocio, explicados para que los entienda cualquiera. Pícale a uno para verlo completo.
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://youtube.com/shorts/RqWf3lOci8U"><img src="assets/videos/i-3000-corto.webp" width="100%" alt="Ver el video: me llegaron 3,000 solicitudes"></a><br><b>Me llegaron 3,000 solicitudes</b><br><sub>Cómo filtré a los programadores</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://youtube.com/shorts/VR2U3gZs_sc"><img src="assets/videos/i-camion.webp" width="100%" alt="Ver el video: tu peor enemigo es un camión"></a><br><b>Tu peor enemigo es un camión</b><br><sub>Qué pasa si se va quien sabe todo</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://youtube.com/shorts/3p1s0FzmdL8"><img src="assets/videos/i-brooks.webp" width="100%" alt="Ver el video: la ley de Brooks"></a><br><b>Más gente lo hace más lento</b><br><sub>La ley de Brooks</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://www.facebook.com/reel/2256294971936519"><img src="assets/videos/secuestro.webp" width="100%" alt="Ver en Facebook: les secuestraron la información"></a><br><b>Les secuestraron la información</b><br><sub>En Facebook</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://www.instagram.com/jos5dev/reel/Df4Mv__vv6h/"><img src="assets/videos/rescate.webp" width="100%" alt="Ver en Instagram: el proyecto más difícil"></a><br><b>El proyecto más difícil</b><br><sub>En Instagram</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://rankit.pro"><img src="assets/videos/rankit.webp" width="100%" alt="Rankit, plataforma para organizar torneos"></a><br><b>Rankit</b><br><sub>Mi producto: torneos de esports</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://youtube.com/shorts/v5OJ0PjxArM"><img src="assets/videos/p-murphy.webp" width="100%" alt="Ver el video: la ley de Murphy en software"></a><br><b>Piensa que todo va a salir mal</b><br><sub>La ley de Murphy en software</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://youtube.com/shorts/q0pMaLSEspU"><img src="assets/videos/b-ceneval.webp" width="100%" alt="Ver el video: cómo me titulé a los 19"></a><br><b>Cómo me titulé a los 19</b><br><sub>Por experiencia profesional</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://youtube.com/shorts/rFHozS9O2y8"><img src="assets/videos/p-linux.webp" width="100%" alt="Ver el video: por qué aprender Linux"></a><br><b>Aprende Linux</b><br><sub>Lo que más dinero te puede dejar</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://www.facebook.com/reel/1007689441678074"><img src="assets/videos/cursos.webp" width="100%" alt="Ver en Facebook: capacita a tu equipo gratis"></a><br><b>Capacita a tu equipo gratis</b><br><sub>En Facebook</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://www.instagram.com/jos5dev/reel/DfwLlkBvHQg/"><img src="assets/videos/juniors.webp" width="100%" alt="Ver en Instagram: cada año saben menos"></a><br><b>Cada año saben menos</b><br><sub>En Instagram</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://eventotes.com"><img src="assets/videos/eventotes.webp" width="100%" alt="Eventotes, sistema para salones de eventos"></a><br><b>Eventotes</b><br><sub>Nuestro producto: salones de eventos</sub></td>
 </tr>
 </table>
 
-<p align="center">Subo los nuevos primero en <a href="https://www.tiktok.com/@jos5dev"><b>TikTok</b></a>. Los demás están en <a href="https://www.youtube.com/@Jos5Dev/shorts"><b>YouTube</b></a>.</p>
+<p align="center">Todos mis videos: <a href="https://www.tiktok.com/@jos5dev"><b>TikTok</b></a> · <a href="https://www.instagram.com/jos5dev/"><b>Instagram</b></a> · <a href="https://www.facebook.com/profile.php?id=61596376684305"><b>Facebook</b></a> · <a href="https://www.youtube.com/@Jos5Dev/shorts"><b>YouTube</b></a></p>
 
 ## Cómo pienso un sistema
 
 Que funcione el día de la presentación es lo fácil. Yo diseño para el lunes en que se cae algo.
 
-<img src="assets/sistema.svg" width="100%" alt="Animación: los pedidos entran a una API, pasan por una cola y tres servidores los procesan. Uno se cae y la cola le pasa el trabajo a otro.">
+<img src="assets/sistema.svg" width="100%" alt="Animación en 3D: los pedidos entran a una API, pasan por una cola y tres servidores los procesan. Uno se cae, la cola le pasa el trabajo a otro y no se pierde ningún pedido.">
 
-## Dónde lo aplico
+## Dónde lo he aplicado
 
-- **[CometaX](https://cometax.click)**, cofundador y líder técnico. Arquitectura, inteligencia artificial aplicada y dos productos propios: Rankit y [Eventotes](https://eventotes.com).
-- **[Rankit.pro](https://rankit.pro)**, fundador. Torneos de esports con puntaje en vivo y marcadores para OBS.
-- **JMB Contadores**, director de proyectos de TI (2024 a 2026). Plataforma fiscal que procesa millones de facturas del SAT: Laravel, FastAPI, MongoDB y Redis Streams.
-- **PuntoZip**, arquitecto consultor. Migré a AWS el sistema VB.NET de una aseguradora sin tener el código fuente original. También trabajé en una plataforma para Merck.
+| | Qué resolví |
+|---|---|
+| **[CometaX](https://cometax.click)**<br><sub>Cofundador y líder técnico</sub> | Arquitectura, inteligencia artificial aplicada y dos productos propios en producción: Rankit y Eventotes |
+| **JMB Contadores**<br><sub>Director de proyectos de TI, 2024 a 2026</sub> | Pasé una plataforma fiscal de un solo bloque a una base por empresa: 157 bases y 2.7 millones de documentos. Importar facturas bajó de 7 minutos a segundos |
+| **PuntoZip**<br><sub>Arquitecto consultor</sub> | Migré a AWS el sistema VB.NET de una aseguradora sin tener el código fuente original. También trabajé en una plataforma para Merck |
 
 ## Código abierto
 
@@ -75,11 +80,10 @@ Mi framework sobre FastAPI. Con un comando arma el backend que nadie quiere escr
 | **[EGAL](https://github.com/JFabrizzio5/EGAL-INFORMATICA)** | Acceso a habitaciones de hotel con celular: ESP32, FastAPI y React Native |
 | **Rankit** | Los servicios del SaaS: [Laravel](https://github.com/JFabrizzio5/RanKitLaravel), [.NET](https://github.com/JFabrizzio5/Rankit-.Net-) y [Python](https://github.com/JFabrizzio5/RanKiT-visibility-tracker-Python) |
 
-## Con qué trabajo
-
-<img src="assets/tecnologias.svg" width="100%" alt="Python, FastAPI, Laravel, .NET, Vue, TypeScript, Java, PostgreSQL, MongoDB, MySQL, Redis, Docker, Kubernetes, Linux, AWS, Google Cloud, Grafana, GitHub y Rust">
+## Certificaciones y premios
 
 **Certificaciones:** Google Cloud y AWS, verificables en [Credly](https://www.credly.com/users/joseph-fabrizzio-hernandez-gonzalez).
+
 **Robótica:** Control Award nacional y Connect Award regional en FIRST Tech Challenge con DonkPink; tercer y cuarto lugar nacional en minisumo con EST 43.
 
 ## ¿Tu sistema ya no da para más?
