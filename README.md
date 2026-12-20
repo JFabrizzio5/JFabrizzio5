@@ -28,6 +28,19 @@ Mi empresa. Hacemos software a la medida para negocios en México: lo diseñamos
   <a href="https://www.instagram.com/cometaxcompany/"><b>@cometaxcompany</b></a>
 </p>
 
+<img src="assets/servicios.svg" width="100%" alt="Animación en 3D: un edificio que se construye piso por piso. Análisis, sistemas a la medida, integraciones, automatización, inteligencia artificial aplicada y mantenimiento cada mes.">
+
+## Productos de CometaX
+
+Dos plataformas propias, en línea. Las diseñamos, las construimos y las operamos nosotros.
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://rankit.pro"><img src="assets/rankit.svg" width="100%" alt="Rankit en una laptop y un celular en 3D"></a><br><b><a href="https://rankit.pro">rankit.pro</a></b><br><sub>Inscripciones, brackets, puntaje en vivo y marcadores para la transmisión. De la cancha de fútbol 7 a la arena de esports.</sub></td>
+<td width="50%" align="center" valign="top"><a href="https://eventotes.com"><img src="assets/eventotes.svg" width="100%" alt="Eventotes en una laptop y un celular en 3D"></a><br><b><a href="https://eventotes.com">eventotes.com</a></b><br><sub>Contratos, pagos y la fiesta completa desde una sola web, con una página para cada cliente del salón.</sub></td>
+</tr>
+</table>
+
 ## Lo que hago
 
 <img src="assets/tecnologias.svg" width="100%" alt="Animación: quince tecnologías que pasan de iconos planos a bloques 3D. Construyo, rescato y mantengo sistemas. Python, FastAPI, Laravel, .NET, Java, Vue, TypeScript, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, Linux, AWS y Google Cloud.">
