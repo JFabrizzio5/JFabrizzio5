@@ -66,6 +66,15 @@ Ingeniería, contratación y negocio, explicados para que los entienda cualquier
 
 <p align="center">Todos mis videos: <a href="https://www.tiktok.com/@jos5dev"><b>TikTok</b></a> · <a href="https://www.instagram.com/jos5dev/"><b>Instagram</b></a> · <a href="https://www.facebook.com/profile.php?id=61596376684305"><b>Facebook</b></a> · <a href="https://www.youtube.com/@Jos5Dev/shorts"><b>YouTube</b></a></p>
 
+## Lo que más me preguntan
+
+- [¿Cómo te titulaste a los 19?](https://github.com/JFabrizzio5/Preguntas-Jos5dev/blob/main/titularme/a-los-19.md)
+- [¿Cómo filtraste 3,000 solicitudes?](https://github.com/JFabrizzio5/Preguntas-Jos5dev/blob/main/contratar/3000-solicitudes.md)
+- [¿Qué me tiene que entregar una consultora?](https://github.com/JFabrizzio5/Preguntas-Jos5dev/blob/main/negocio/que-me-deben-entregar.md)
+- [¿Cómo haces las animaciones 3D?](https://github.com/JFabrizzio5/Preguntas-Jos5dev/blob/main/ingenieria/como-hago-los-3d.md)
+
+Hay 45 respuestas en **[Preguntas a Jos5dev](https://jfabrizzio5.github.io/Preguntas-Jos5dev/)**.
+
 ## Cómo pienso un sistema
 
 Que funcione el día de la presentación es lo fácil. Yo diseño para el lunes en que se cae algo.
