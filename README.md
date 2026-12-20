@@ -71,7 +71,7 @@ Que funcione el día de la presentación es lo fácil. Yo diseño para el lunes 
 
 Mi framework sobre FastAPI. Con un comando arma el backend que nadie quiere escribir dos veces, y después revisa que nadie rompa la arquitectura, sea una persona o un agente de IA. Está en alfa y [publicado en PyPI](https://pypi.org/project/jfastframework/).
 
-<a href="https://github.com/JFabrizzio5/JFastFramework"><img src="assets/jfast.svg" width="100%" alt="Terminal: pip install jfastframework, jfast start shop, jfast dev"></a>
+<a href="https://github.com/JFabrizzio5/JFastFramework"><img src="assets/jfast.svg" width="100%" alt="Animación en 3D: se escriben pip install jfastframework, jfast start shop y jfast dev, y el proyecto se arma en bloques con FastAPI, PostgreSQL, Redis y Vue alrededor del logo."></a>
 
 | Proyecto | Qué es |
 |---|---|
@@ -80,11 +80,27 @@ Mi framework sobre FastAPI. Con un comando arma el backend que nadie quiere escr
 | **[EGAL](https://github.com/JFabrizzio5/EGAL-INFORMATICA)** | Acceso a habitaciones de hotel con celular: ESP32, FastAPI y React Native |
 | **Rankit** | Los servicios del SaaS: [Laravel](https://github.com/JFabrizzio5/RanKitLaravel), [.NET](https://github.com/JFabrizzio5/Rankit-.Net-) y [Python](https://github.com/JFabrizzio5/RanKiT-visibility-tracker-Python) |
 
-## Certificaciones y premios
+## Certificaciones
 
-**Certificaciones:** Google Cloud y AWS, verificables en [Credly](https://www.credly.com/users/joseph-fabrizzio-hernandez-gonzalez).
+<a href="https://www.credly.com/users/joseph-fabrizzio-hernandez-gonzalez"><img src="assets/certificaciones.svg" width="100%" alt="Carrusel en 3D con insignias oficiales de AWS Serverless y de Google Cloud: Kubernetes, Cloud Run, BigQuery ML y APIs de Machine Learning. 13 credenciales de nube."></a>
 
-**Robótica:** Control Award nacional y Connect Award regional en FIRST Tech Challenge con DonkPink; tercer y cuarto lugar nacional en minisumo con EST 43.
+| Con práctica evaluada | Fundamentos de Google Cloud |
+|---|---|
+| [AWS Serverless Demonstrated](https://www.credly.com/badges/e7ea15d2-b111-4f0d-a081-fe15b6e52fb4/public_url) | [Digital Transformation](https://www.skills.google/public_profiles/1e3a32fc-0f9b-4772-aa49-6bde44db9830/badges/28001877) |
+| [Manage Kubernetes in Google Cloud](https://www.credly.com/badges/08c2e7c8-287d-406e-be17-71a4dbbd009c/public_url) | [Innovating with Artificial Intelligence](https://www.skills.google/public_profiles/1e3a32fc-0f9b-4772-aa49-6bde44db9830/badges/28012694) |
+| [Serverless Applications on Cloud Run](https://www.credly.com/badges/2e70dc45-7864-4df8-b1dc-987f6f10f0b0/public_url) | [Exploring Data Transformation](https://www.skills.google/public_profiles/1e3a32fc-0f9b-4772-aa49-6bde44db9830/badges/28011487) |
+| [Create ML Models with BigQuery ML](https://www.credly.com/badges/d1fc4c54-8ccb-4891-90aa-0907645d78db/public_url) | [Trust and Security](https://www.skills.google/public_profiles/1e3a32fc-0f9b-4772-aa49-6bde44db9830/badges/28014062) |
+| [Use Machine Learning APIs](https://www.credly.com/badges/7495382c-404e-4a89-a75c-7fa8db3440a5/public_url) | [Modernize Infrastructure and Applications](https://www.skills.google/public_profiles/1e3a32fc-0f9b-4772-aa49-6bde44db9830/badges/28014757) |
+| | [Scaling with Google Cloud Operations](https://www.skills.google/public_profiles/1e3a32fc-0f9b-4772-aa49-6bde44db9830/badges/28015015) |
+| | [Responsible AI for Digital Leaders](https://www.skills.google/public_profiles/1e3a32fc-0f9b-4772-aa49-6bde44db9830/badges/28092443) |
+| | Ruta completa de Cloud Digital Leader |
+
+## Premios en robótica
+
+| Equipo | Premio |
+|---|---|
+| **DonkPink**, FIRST Tech Challenge | Control Award en la etapa nacional y Connect Award en la regional |
+| **EST 43**, minisumo | Tercer y cuarto lugar nacional |
 
 ## ¿Tu sistema ya no da para más?
 
