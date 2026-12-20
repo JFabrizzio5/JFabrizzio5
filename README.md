@@ -12,7 +12,9 @@
   <a href="Joseph_Fabrizzio_CV.pdf"><b>CV</b></a>
 </p>
 
-Soy Joseph, líder técnico y cofundador de [CometaX](https://cometax.click). Programo desde los 10 años y llevo 7 trabajando en esto. Me titulé a los 19 como ingeniero en informática por experiencia profesional, vía CENEVAL. Hoy hago tres cosas: **construyo** sistemas para empresas, **rescato** los que otros dan por perdidos y **cuento** en video lo que voy aprendiendo.
+# Joseph Fabrizzio Hernández González · Jos5dev
+
+Soy Joseph, líder técnico y cofundador de [CometaX](https://cometax.click), en Ciudad de México. Programo desde los 10 años y llevo 7 trabajando en esto. Me titulé a los 19 como ingeniero en informática por experiencia profesional, vía CENEVAL. Hoy hago tres cosas: **construyo** sistemas para empresas, **rescato** los que otros dan por perdidos y **cuento** en video lo que voy aprendiendo.
 
 ## CometaX
 
